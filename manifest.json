@@ -1,0 +1,37 @@
+{
+  "business": "Ra Ra's by Grace",
+  "vertical": "retail",
+  "category": "Boutique",
+  "city": "Hickory NC",
+  "slug": "ra-ra-s-by-grace",
+  "art_direction": "Carniceria red + produce green; bold market type",
+  "theme_key": "carniceria-red",
+  "layout_variant": 2,
+  "colors": {
+    "ink": "#1A1210",
+    "paper": "#FFF8F5",
+    "accent": "#DC2626",
+    "secondary": "#16A34A"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(704) 689-4448",
+    "address": "5615 Bethel Church Rd, Hickory",
+    "email": "RaRasbyGrace@gmail.com"
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
